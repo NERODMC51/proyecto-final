@@ -14,6 +14,8 @@ interface UsuarioDemo extends Usuario {
 
 const USUARIOS_DEMO: UsuarioDemo[] = [
   { nombreUsuario: 'admin', clave: 'admin123', nombre: 'Administrador', rol: 'admin' },
+  { nombreUsuario: 'owen', clave: 'owen1234', nombre: 'Owen', rol: 'usuario' },
+  { nombreUsuario: 'nicolas', clave: 'nicolas1234', nombre: 'Nicolás', rol: 'usuario' },
 ];
 
 const normalizar = (texto: string): string => texto.trim().toLowerCase();
